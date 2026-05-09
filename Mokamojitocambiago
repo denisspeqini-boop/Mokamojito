@@ -1,0 +1,447 @@
+Struttura:
+MokaMojito/
+├── Home
+├── Chi Siamo
+├── Menu
+├── Eventi
+├── Galleria
+├── Contatti
+└── Prenota
+Homepage:
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MokaMojito Cambiago - Caffetteria e cocktail bar. Il gusto del caffè italiano incontra i migliori cocktail. Aperitivi, brunch e serate a tema.">
+    <title>MokaMojito | Caffetteria & Cocktail Bar a Cambiago</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGAZIONE -->
+    <header class="header">
+        <nav class="nav">
+            <a href="/" class="logo">
+                <span class="logo-moka">Moka</span><span class="logo-mojito">Mojito</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#chi-siamo">Chi Siamo</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#eventi">Eventi</a></li>
+                <li><a href="#galleria">Galleria</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+                <li><a href="#prenota" class="btn-prenota">Prenota</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Caffè al mattino.<br>Mojito alla sera.</h1>
+            <p>Il tuo nuovo punto di ritrovo a Cambiago, dove il profumo della moka incontra la freschezza dei cocktail.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Scopri il Menu</a>
+                <a href="#prenota" class="btn btn-secondary">Prenota un Tavolo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHI SIAMO -->
+    <section id="chi-siamo" class="section chi-siamo">
+        <div class="container">
+            <h2>Chi Siamo</h2>
+            <div class="chi-siamo-content">
+                <div class="chi-siamo-text">
+                    <p><strong>MokaMojito</strong> nasce dall'idea di creare uno spazio versatile nel cuore di Cambiago: un luogo dove iniziare la giornata con un caffè artigianale e concluderla con un cocktail preparato a regola d'arte.</p>
+                    <p>Dalla colazione all'aperitivo, dal brunch del weekend alle serate a tema, ogni momento ha il suo gusto.</p>
+                    <ul class="valori">
+                        <li>☕ Caffè specialty tostato localmente</li>
+                        <li>🍹 Cocktail classici e signature</li>
+                        <li>🥐 Pasticceria fresca ogni giorno</li>
+                        <li>🎵 Musica e atmosfera curata</li>
+                    </ul>
+                </div>
+                <div class="chi-siamo-image">
+                    <img src="images/locale.jpg" alt="Interno del locale MokaMojito a Cambiago">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <h2>Il Nostro Menu</h2>
+            
+            <div class="menu-grid">
+                <!-- Caffetteria -->
+                <div class="menu-category">
+                    <h3>☕ Caffetteria</h3>
+                    <ul>
+                        <li><span>Espresso</span><span>€1,20</span></li>
+                        <li><span>Cappuccino</span><span>€1,80</span></li>
+                        <li><span>Caffè Specialty</span><span>€2,50</span></li>
+                        <li><span>Latte Macchiato</span><span>€2,00</span></li>
+                        <li><span>Matcha Latte</span><span>€3,50</span></li>
+                    </ul>
+                </div>
+
+                <!-- Cocktail -->
+                <div class="menu-category">
+                    <h3>🍹 Cocktail</h3>
+                    <ul>
+                        <li><span>Mojito Classico</span><span>€7,00</span></li>
+                        <li><span>Moka Mojito (signature)</span><span>€8,50</span></li>
+                        <li><span>Aperol Spritz</span><span>€6,00</span></li>
+                        <li><span>Negroni</span><span>€7,50</span></li>
+                        <li><span>Moscow Mule</span><span>€7,00</span></li>
+                    </ul>
+                </div>
+
+                <!-- Food -->
+                <div class="menu-category">
+                    <h3>🥐 Food</h3>
+                    <ul>
+                        <li><span>Cornetto artigianale</span><span>€1,50</span></li>
+                        <li><span>Toast prosciutto e formaggio</span><span>€4,50</span></li>
+                        <li><span>Tagliere aperitivo</span><span>€12,00</span></li>
+                        <li><span>Brunch del weekend</span><span>€15,00</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="menu-note">Menu completo disponibile in locale. Segnalaci eventuali allergie o intolleranze.</p>
+        </div>
+    </section>
+
+    <!-- EVENTI -->
+    <section id="eventi" class="section eventi">
+        <div class="container">
+            <h2>Eventi & Serate</h2>
+            <div class="eventi-grid">
+                <div class="evento-card">
+                    <span class="evento-giorno">Giovedì</span>
+                    <h4>Aperitivo Live</h4>
+                    <p>Musica dal vivo con artisti locali. Dalle 19:00.</p>
+                </div>
+                <div class="evento-card">
+                    <span class="evento-giorno">Venerdì</span>
+                    <h4>Cocktail Night</h4>
+                    <p>2x1 sui cocktail signature. Dalle 18:00 alle 21:00.</p>
+                </div>
+                <div class="evento-card">
+                    <span class="evento-giorno">Sabato & Domenica</span>
+                    <h4>Brunch Time</h4>
+                    <p>Brunch completo con dolce e salato. Dalle 10:00 alle 14:00.</p>
+                </div>
+            </div>
+            <p>Vuoi organizzare un evento privato? <a href="#contatti">Contattaci</a> per info e prenotazioni.</p>
+        </div>
+    </section>
+
+    <!-- GALLERIA -->
+    <section id="galleria" class="section galleria">
+        <div class="container">
+            <h2>Galleria</h2>
+            <div class="gallery-grid">
+                <img src="images/gallery-1.jpg" alt="Cocktail MokaMojito">
+                <img src="images/gallery-2.jpg" alt="Caffè specialty">
+                <img src="images/gallery-3.jpg" alt="Interno del locale">
+                <img src="images/gallery-4.jpg" alt="Aperitivo con tagliere">
+                <img src="images/gallery-5.jpg" alt="Serata live">
+                <img src="images/gallery-6.jpg" alt="Brunch del weekend">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATTI -->
+    <section id="contatti" class="section contatti">
+        <div class="container">
+            <h2>Dove Trovarci</h2>
+            <div class="contatti-grid">
+                <div class="contatti-info">
+                    <p><strong>📍 Indirizzo</strong><br>Via Roma, 25 – 20040 Cambiago (MI)</p>
+                    <p><strong>📞 Telefono</strong><br><a href="tel:+390299999999">02 9999 9999</a></p>
+                    <p><strong>✉️ Email</strong><br><a href="mailto:info@mokamojito.it">info@mokamojito.it</a></p>
+                    <p><strong>🕐 Orari</strong></p>
+                    <ul class="orari">
+                        <li>Lun – Ven: 7:00 – 23:00</li>
+                        <li>Sabato: 8:00 – 24:00</li>
+                        <li>Domenica: 9:00 – 22:00</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+                <div class="contatti-mappa">
+                    <!-- Embed Google Maps -->
+                    <iframe 
+                        src="[google.com](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11175.123456!2d9.432!3d45.567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQ2FtYmlhZ28!5e0!3m2!1sit!2sit!4v1234567890)"
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRENOTAZIONE -->
+    <section id="prenota" class="section prenota">
+        <div class="container">
+            <h2>Prenota un Tavolo</h2>
+            <form class="form-prenota" action="/prenota" method="POST">
+                <div class="form-row">
+                    <input type="text" name="nome" placeholder="Nome e Cognome" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-row">
+                    <input type="tel" name="telefono" placeholder="Telefono" required>
+                    <input type="number" name="persone" placeholder="N° persone" min="1" max="20" required>
+                </div>
+                <div class="form-row">
+                    <input type="date" name="data" required>
+                    <input type="time" name="ora" required>
+                </div>
+                <textarea name="note" placeholder="Note o richieste particolari"></textarea>
+                <button type="submit" class="btn btn-primary">Invia Prenotazione</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>MokaMojito</strong> – Caffetteria & Cocktail Bar</p>
+            <p>Via Roma, 25 – 20040 Cambiago (MI) | P.IVA 12345678901</p>
+            <p>© 2026 MokaMojito. Tutti i diritti riservati. | <a href="/privacy">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+Foglio di stile:
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MokaMojito Cambiago - Caffetteria e cocktail bar. Il gusto del caffè italiano incontra i migliori cocktail. Aperitivi, brunch e serate a tema.">
+    <title>MokaMojito | Caffetteria & Cocktail Bar a Cambiago</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGAZIONE -->
+    <header class="header">
+        <nav class="nav">
+            <a href="/" class="logo">
+                <span class="logo-moka">Moka</span><span class="logo-mojito">Mojito</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#chi-siamo">Chi Siamo</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#eventi">Eventi</a></li>
+                <li><a href="#galleria">Galleria</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+                <li><a href="#prenota" class="btn-prenota">Prenota</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Caffè al mattino.<br>Mojito alla sera.</h1>
+            <p>Il tuo nuovo punto di ritrovo a Cambiago, dove il profumo della moka incontra la freschezza dei cocktail.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Scopri il Menu</a>
+                <a href="#prenota" class="btn btn-secondary">Prenota un Tavolo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHI SIAMO -->
+    <section id="chi-siamo" class="section chi-siamo">
+        <div class="container">
+            <h2>Chi Siamo</h2>
+            <div class="chi-siamo-content">
+                <div class="chi-siamo-text">
+                    <p><strong>MokaMojito</strong> nasce dall'idea di creare uno spazio versatile nel cuore di Cambiago: un luogo dove iniziare la giornata con un caffè artigianale e concluderla con un cocktail preparato a regola d'arte.</p>
+                    <p>Dalla colazione all'aperitivo, dal brunch del weekend alle serate a tema, ogni momento ha il suo gusto.</p>
+                    <ul class="valori">
+                        <li>☕ Caffè specialty tostato localmente</li>
+                        <li>🍹 Cocktail classici e signature</li>
+                        <li>🥐 Pasticceria fresca ogni giorno</li>
+                        <li>🎵 Musica e atmosfera curata</li>
+                    </ul>
+                </div>
+                <div class="chi-siamo-image">
+                    <img src="images/locale.jpg" alt="Interno del locale MokaMojito a Cambiago">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <h2>Il Nostro Menu</h2>
+            
+            <div class="menu-grid">
+                <!-- Caffetteria -->
+                <div class="menu-category">
+                    <h3>☕ Caffetteria</h3>
+                    <ul>
+                        <li><span>Espresso</span><span>€1,20</span></li>
+                        <li><span>Cappuccino</span><span>€1,80</span></li>
+                        <li><span>Caffè Specialty</span><span>€2,50</span></li>
+                        <li><span>Latte Macchiato</span><span>€2,00</span></li>
+                        <li><span>Matcha Latte</span><span>€3,50</span></li>
+                    </ul>
+                </div>
+
+                <!-- Cocktail -->
+                <div class="menu-category">
+                    <h3>🍹 Cocktail</h3>
+                    <ul>
+                        <li><span>Mojito Classico</span><span>€7,00</span></li>
+                        <li><span>Moka Mojito (signature)</span><span>€8,50</span></li>
+                        <li><span>Aperol Spritz</span><span>€6,00</span></li>
+                        <li><span>Negroni</span><span>€7,50</span></li>
+                        <li><span>Moscow Mule</span><span>€7,00</span></li>
+                    </ul>
+                </div>
+
+                <!-- Food -->
+                <div class="menu-category">
+                    <h3>🥐 Food</h3>
+                    <ul>
+                        <li><span>Cornetto artigianale</span><span>€1,50</span></li>
+                        <li><span>Toast prosciutto e formaggio</span><span>€4,50</span></li>
+                        <li><span>Tagliere aperitivo</span><span>€12,00</span></li>
+                        <li><span>Brunch del weekend</span><span>€15,00</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="menu-note">Menu completo disponibile in locale. Segnalaci eventuali allergie o intolleranze.</p>
+        </div>
+    </section>
+
+    <!-- EVENTI -->
+    <section id="eventi" class="section eventi">
+        <div class="container">
+            <h2>Eventi & Serate</h2>
+            <div class="eventi-grid">
+                <div class="evento-card">
+                    <span class="evento-giorno">Giovedì</span>
+                    <h4>Aperitivo Live</h4>
+                    <p>Musica dal vivo con artisti locali. Dalle 19:00.</p>
+                </div>
+                <div class="evento-card">
+                    <span class="evento-giorno">Venerdì</span>
+                    <h4>Cocktail Night</h4>
+                    <p>2x1 sui cocktail signature. Dalle 18:00 alle 21:00.</p>
+                </div>
+                <div class="evento-card">
+                    <span class="evento-giorno">Sabato & Domenica</span>
+                    <h4>Brunch Time</h4>
+                    <p>Brunch completo con dolce e salato. Dalle 10:00 alle 14:00.</p>
+                </div>
+            </div>
+            <p>Vuoi organizzare un evento privato? <a href="#contatti">Contattaci</a> per info e prenotazioni.</p>
+        </div>
+    </section>
+
+    <!-- GALLERIA -->
+    <section id="galleria" class="section galleria">
+        <div class="container">
+            <h2>Galleria</h2>
+            <div class="gallery-grid">
+                <img src="images/gallery-1.jpg" alt="Cocktail MokaMojito">
+                <img src="images/gallery-2.jpg" alt="Caffè specialty">
+                <img src="images/gallery-3.jpg" alt="Interno del locale">
+                <img src="images/gallery-4.jpg" alt="Aperitivo con tagliere">
+                <img src="images/gallery-5.jpg" alt="Serata live">
+                <img src="images/gallery-6.jpg" alt="Brunch del weekend">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATTI -->
+    <section id="contatti" class="section contatti">
+        <div class="container">
+            <h2>Dove Trovarci</h2>
+            <div class="contatti-grid">
+                <div class="contatti-info">
+                    <p><strong>📍 Indirizzo</strong><br>Via Roma, 25 – 20040 Cambiago (MI)</p>
+                    <p><strong>📞 Telefono</strong><br><a href="tel:+390299999999">02 9999 9999</a></p>
+                    <p><strong>✉️ Email</strong><br><a href="mailto:info@mokamojito.it">info@mokamojito.it</a></p>
+                    <p><strong>🕐 Orari</strong></p>
+                    <ul class="orari">
+                        <li>Lun – Ven: 7:00 – 23:00</li>
+                        <li>Sabato: 8:00 – 24:00</li>
+                        <li>Domenica: 9:00 – 22:00</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+                <div class="contatti-mappa">
+                    <!-- Embed Google Maps -->
+                    <iframe 
+                        src="[google.com](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11175.123456!2d9.432!3d45.567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQ2FtYmlhZ28!5e0!3m2!1sit!2sit!4v1234567890)"
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRENOTAZIONE -->
+    <section id="prenota" class="section prenota">
+        <div class="container">
+            <h2>Prenota un Tavolo</h2>
+            <form class="form-prenota" action="/prenota" method="POST">
+                <div class="form-row">
+                    <input type="text" name="nome" placeholder="Nome e Cognome" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-row">
+                    <input type="tel" name="telefono" placeholder="Telefono" required>
+                    <input type="number" name="persone" placeholder="N° persone" min="1" max="20" required>
+                </div>
+                <div class="form-row">
+                    <input type="date" name="data" required>
+                    <input type="time" name="ora" required>
+                </div>
+                <textarea name="note" placeholder="Note o richieste particolari"></textarea>
+                <button type="submit" class="btn btn-primary">Invia Prenotazione</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>MokaMojito</strong> – Caffetteria & Cocktail Bar</p>
+            <p>Via Roma, 25 – 20040 Cambiago (MI) | P.IVA 12345678901</p>
+            <p>© 2026 MokaMojito. Tutti i diritti riservati. | <a href="/privacy">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
